@@ -1,6 +1,6 @@
 # S&P (ES/MES) Pre-Market Conditions — 2026-12-01
 
-_Generated 11/30/2026, 9:33:54 PM ET · data as of last Yahoo Finance print, informational only, not a trade signal._
+_Generated 11/30/2026, 10:06:54 PM ET · data as of last Yahoo Finance print, informational only, not a trade signal._
 
 ## Today's Read: MIXED
 
@@ -13,26 +13,26 @@ _This is an environment read, not a trade call — both setups still require the
 
 | Level | Price | Distance from current |
 |---|---|---|
-| Current (ES) | 7373.25 | — |
-| Previous Day High (PDH) | 7383.75 | -10.50 |
-| Previous Day Low (PDL) | 7314.50 | 58.75 |
-| Overnight High (ONH) | 7378.25 | -5.00 |
-| Overnight Low (ONL) | 7342.25 | 31.00 |
+| Current (ES) | 7377.25 | — |
+| Previous Day High (PDH) | 7383.75 | -6.50 |
+| Previous Day Low (PDL) | 7314.50 | 62.75 |
+| Overnight High (ONH) | 7380.50 | -3.25 |
+| Overnight Low (ONL) | 7342.25 | 35.00 |
 
 ## Level Confluence
 
 Levels within 24 pts of each other (stronger, higher-conviction zones):
 
-- **PDH & ONH** are only 5.5 pts apart — a cluster worth weighting more.
+- **PDH & ONH** are only 3.25 pts apart — a cluster worth weighting more.
 
 ## Overnight Range
 
-Overnight range: **36.00 pts** vs. 20-session average of **157.50 pts** → **Tight**.
+Overnight range: **38.25 pts** vs. 20-session average of **157.55 pts** → **Tight**.
 _Tight range = levels are bunched close together; watch for lower-quality/choppy sweeps._
 
 ## Gap
 
-Current price is **+27.00 pts** vs. previous RTH close (7346.25).
+Current price is **+30.75 pts** vs. previous RTH close (7346.50).
 - Price is currently inside all four levels (no level broken pre-market).
 
 ## Economic Calendar Today
