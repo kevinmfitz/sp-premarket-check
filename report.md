@@ -1,6 +1,6 @@
 # S&P (ES/MES) Pre-Market Conditions — 2026-12-02
 
-_Generated 12/2/2026, 4:42:58 AM ET · data as of last Yahoo Finance print, informational only, not a trade signal._
+_Generated 12/2/2026, 5:58:52 AM ET · data as of last Yahoo Finance print, informational only, not a trade signal._
 
 ## Today's Read: MIXED
 
@@ -28,7 +28,7 @@ Levels within 24 pts of each other (stronger, higher-conviction zones):
 
 ## Overnight Range
 
-Overnight range: **35.00 pts** vs. 20-session average of **157.29 pts** → **Tight**.
+Overnight range: **35.00 pts** vs. 20-session average of **157.24 pts** → **Tight**.
 _Tight range = levels are bunched close together; watch for lower-quality/choppy sweeps._
 
 ## Gap
