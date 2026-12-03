@@ -1,42 +1,40 @@
 {
   "levels": {
     "symbol": "ES=F",
-    "asOfUTC": "2026-12-02T11:16:12.211Z",
-    "currentPrice": 7401,
-    "prevDate": "2026-12-01",
-    "PDH": 7428.25,
-    "PDL": 7359.25,
-    "prevClose": 7418,
-    "sessionDate": "2026-12-02",
-    "ONH": 7415.5,
-    "ONL": 7380.5,
-    "currentOnRange": 35,
-    "avgOnRange20": 157.2375,
+    "asOfUTC": "2026-12-03T14:04:55.948Z",
+    "currentPrice": 7359.25,
+    "prevDate": "2026-12-02",
+    "PDH": 7438.25,
+    "PDL": 7393,
+    "prevClose": 7414,
+    "sessionDate": "2026-12-03",
+    "ONH": 7424.75,
+    "ONL": 7315.5,
+    "currentOnRange": 109.25,
+    "avgOnRange20": 156.9,
     "onRangeSampleSize": 20,
-    "gapPoints": -17
+    "gapPoints": -54.75
   },
   "events": [],
   "clusters": [
     {
       "a": "PDH",
       "b": "ONH",
-      "distance": 12.75
-    },
-    {
-      "a": "PDL",
-      "b": "ONL",
-      "distance": 21.25
+      "distance": 13.5
     }
   ],
   "threshold": 24,
-  "rangeRead": "Tight",
-  "breakoutNotes": [],
+  "rangeRead": "Normal",
+  "breakoutNotes": [
+    "Trading BELOW Previous Day Low (7393)"
+  ],
   "verdict": {
-    "verdict": "MIXED",
-    "verdictClass": "mixed",
+    "verdict": "FAVORABLE",
+    "verdictClass": "favorable",
     "notes": [
-      "Confluence: PDH/ONH, PDL/ONL clustered — stronger, higher-conviction zone(s) today.",
-      "Overnight range is tight — levels are bunched close together, higher chop/false-sweep risk."
+      "Confluence: PDH/ONH clustered — stronger, higher-conviction zone(s) today.",
+      "Overnight range is normal — no unusual skew toward either setup from range alone.",
+      "Pre-market: Trading BELOW Previous Day Low (7393) — that level's sweep/break may already be in motion before the open."
     ]
   }
 }
