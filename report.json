@@ -1,8 +1,8 @@
 {
   "levels": {
     "symbol": "ES=F",
-    "asOfUTC": "2026-12-04T20:02:54.975Z",
-    "currentPrice": 7317.75,
+    "asOfUTC": "2026-12-04T20:58:52.520Z",
+    "currentPrice": 7303,
     "prevDate": "2026-12-03",
     "PDH": 7432.25,
     "PDL": 7354,
@@ -11,9 +11,9 @@
     "ONH": 7420.25,
     "ONL": 7316.75,
     "currentOnRange": 103.5,
-    "avgOnRange20": 150.025,
+    "avgOnRange20": 150.075,
     "onRangeSampleSize": 20,
-    "gapPoints": -96.25
+    "gapPoints": -111
   },
   "events": [
     {
@@ -33,6 +33,7 @@
   "threshold": 23,
   "rangeRead": "Normal",
   "breakoutNotes": [
+    "Trading BELOW Overnight Low (7316.75)",
     "Trading BELOW Previous Day Low (7354)"
   ],
   "verdict": {
@@ -41,7 +42,7 @@
     "notes": [
       "Confluence: PDH/ONH clustered — stronger, higher-conviction zone(s) today.",
       "Overnight range is normal — no unusual skew toward either setup from range alone.",
-      "Pre-market: Trading BELOW Previous Day Low (7354) — that level's sweep/break may already be in motion before the open.",
+      "Pre-market: Trading BELOW Overnight Low (7316.75); Trading BELOW Previous Day Low (7354) — that level's sweep/break may already be in motion before the open.",
       "High-impact release(s) today (Employment Situation (NFP)) — expect sharper, noisier moves; often the catalyst for the opening sweep, not a reason to skip."
     ]
   }
