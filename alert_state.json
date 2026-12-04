@@ -1,10 +1,10 @@
 {
-  "sessionDate": "2026-12-03",
+  "sessionDate": "2026-12-04",
   "levels": {
-    "PDH": 7438.25,
-    "PDL": 7393,
-    "ONH": 7424.75,
-    "ONL": 7315.5
+    "PDH": 7432.25,
+    "PDL": 7354,
+    "ONH": 7420.25,
+    "ONL": 7316.75
   },
   "state": {
     "PDH": {
@@ -12,8 +12,8 @@
       "brokenAt": null
     },
     "PDL": {
-      "status": "broken",
-      "brokenAt": 1796311489
+      "status": "none",
+      "brokenAt": null
     },
     "ONH": {
       "status": "none",
