@@ -1,8 +1,8 @@
 {
   "levels": {
     "symbol": "ES=F",
-    "asOfUTC": "2026-12-08T01:42:56.256Z",
-    "currentPrice": 7227.5,
+    "asOfUTC": "2026-12-08T02:17:48.394Z",
+    "currentPrice": 7233.75,
     "prevDate": "2026-12-07",
     "PDH": 7277,
     "PDL": 7209.5,
@@ -13,7 +13,7 @@
     "currentOnRange": 24.75,
     "avgOnRange20": 137.425,
     "onRangeSampleSize": 20,
-    "gapPoints": -4
+    "gapPoints": 2.25
   },
   "events": [],
   "clusters": [
