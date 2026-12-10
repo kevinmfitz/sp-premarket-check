@@ -1,12 +1,12 @@
-# S&P (ES/MES) Pre-Market Conditions — 2026-12-09
+# S&P (ES/MES) Pre-Market Conditions — 2026-12-10
 
-_Generated 12/8/2026, 6:45:24 PM ET · data as of last Yahoo Finance print, informational only, not a trade signal._
+_Generated 12/9/2026, 8:55:20 PM ET · data as of last Yahoo Finance print, informational only, not a trade signal._
 
-## Today's Read: MIXED
+## Today's Read: FAVORABLE
 
-- Confluence: ONH/ONL clustered — stronger, higher-conviction zone(s) today.
-- Overnight range is tight — levels are bunched close together, higher chop/false-sweep risk.
-- High-impact release(s) today (FOMC Rate Decision + SEP/Dot Plot) — expect sharper, noisier moves; often the catalyst for the opening sweep, not a reason to skip.
+- Confluence: PDH/ONH clustered — stronger, higher-conviction zone(s) today.
+- Overnight range is normal — no unusual skew toward either setup from range alone.
+- High-impact release(s) today (CPI) — expect sharper, noisier moves; often the catalyst for the opening sweep, not a reason to skip.
 
 _This is an environment read, not a trade call — both setups still require their full live sequence to confirm._
 
@@ -14,31 +14,30 @@ _This is an environment read, not a trade call — both setups still require the
 
 | Level | Price | Distance from current |
 |---|---|---|
-| Current (ES) | 7237.50 | — |
-| Previous Day High (PDH) | 7277.50 | -40.00 |
-| Previous Day Low (PDL) | 7212.75 | 24.75 |
-| Overnight High (ONH) | 7253.50 | -16.00 |
-| Overnight Low (ONL) | 7236.75 | 0.75 |
+| Current (ES) | 7196.00 | — |
+| Previous Day High (PDH) | 7295.25 | -99.25 |
+| Previous Day Low (PDL) | 7163.25 | 32.75 |
+| Overnight High (ONH) | 7302.00 | -106.00 |
+| Overnight Low (ONL) | 7191.25 | 4.75 |
 
 ## Level Confluence
 
 Levels within 20 pts of each other (stronger, higher-conviction zones):
 
-- **ONH & ONL** are only 16.75 pts apart — a cluster worth weighting more.
+- **PDH & ONH** are only 6.75 pts apart — a cluster worth weighting more.
 
 ## Overnight Range
 
-Overnight range: **16.75 pts** vs. 20-session average of **130.43 pts** → **Tight**.
-_Tight range = levels are bunched close together; watch for lower-quality/choppy sweeps._
+Overnight range: **110.75 pts** vs. 20-session average of **133.88 pts** → **Normal**.
 
 ## Gap
 
-Current price is **-25.00 pts** vs. previous RTH close (7262.50).
+Current price is **-68.50 pts** vs. previous RTH close (7264.50).
 - Price is currently inside all four levels (no level broken pre-market).
 
 ## Economic Calendar Today
 
-- **14:00 ET** — FOMC Rate Decision + SEP/Dot Plot (high impact)
+- **08:30 ET** — CPI (high impact)
 
 _High-impact releases at/near 8:30 ET often ARE the catalyst for the initial ONH/ONL sweep right at the open — expect more noise, not necessarily a reason to skip._
 

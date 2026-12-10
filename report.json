@@ -1,45 +1,45 @@
 {
   "levels": {
     "symbol": "ES=F",
-    "asOfUTC": "2026-12-08T23:45:24.963Z",
-    "currentPrice": 7237.5,
-    "prevDate": "2026-12-08",
-    "PDH": 7277.5,
-    "PDL": 7212.75,
-    "prevClose": 7262.5,
-    "sessionDate": "2026-12-09",
-    "ONH": 7253.5,
-    "ONL": 7236.75,
-    "currentOnRange": 16.75,
-    "avgOnRange20": 130.425,
+    "asOfUTC": "2026-12-10T01:55:20.836Z",
+    "currentPrice": 7196,
+    "prevDate": "2026-12-09",
+    "PDH": 7295.25,
+    "PDL": 7163.25,
+    "prevClose": 7264.5,
+    "sessionDate": "2026-12-10",
+    "ONH": 7302,
+    "ONL": 7191.25,
+    "currentOnRange": 110.75,
+    "avgOnRange20": 133.875,
     "onRangeSampleSize": 20,
-    "gapPoints": -25
+    "gapPoints": -68.5
   },
   "events": [
     {
-      "date": "2026-12-09",
-      "event": "FOMC Rate Decision + SEP/Dot Plot",
-      "time": "14:00 ET",
+      "date": "2026-12-10",
+      "event": "CPI",
+      "time": "08:30 ET",
       "impact": "high"
     }
   ],
   "clusters": [
     {
-      "a": "ONH",
-      "b": "ONL",
-      "distance": 16.75
+      "a": "PDH",
+      "b": "ONH",
+      "distance": 6.75
     }
   ],
   "threshold": 20,
-  "rangeRead": "Tight",
+  "rangeRead": "Normal",
   "breakoutNotes": [],
   "verdict": {
-    "verdict": "MIXED",
-    "verdictClass": "mixed",
+    "verdict": "FAVORABLE",
+    "verdictClass": "favorable",
     "notes": [
-      "Confluence: ONH/ONL clustered — stronger, higher-conviction zone(s) today.",
-      "Overnight range is tight — levels are bunched close together, higher chop/false-sweep risk.",
-      "High-impact release(s) today (FOMC Rate Decision + SEP/Dot Plot) — expect sharper, noisier moves; often the catalyst for the opening sweep, not a reason to skip."
+      "Confluence: PDH/ONH clustered — stronger, higher-conviction zone(s) today.",
+      "Overnight range is normal — no unusual skew toward either setup from range alone.",
+      "High-impact release(s) today (CPI) — expect sharper, noisier moves; often the catalyst for the opening sweep, not a reason to skip."
     ]
   }
 }
