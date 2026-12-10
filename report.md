@@ -1,10 +1,10 @@
 # S&P (ES/MES) Pre-Market Conditions — 2026-12-10
 
-_Generated 12/9/2026, 8:55:20 PM ET · data as of last Yahoo Finance print, informational only, not a trade signal._
+_Generated 12/9/2026, 10:18:56 PM ET · data as of last Yahoo Finance print, informational only, not a trade signal._
 
 ## Today's Read: FAVORABLE
 
-- Confluence: PDH/ONH clustered — stronger, higher-conviction zone(s) today.
+- Confluence: PDH/ONH, PDL/ONL clustered — stronger, higher-conviction zone(s) today.
 - Overnight range is normal — no unusual skew toward either setup from range alone.
 - High-impact release(s) today (CPI) — expect sharper, noisier moves; often the catalyst for the opening sweep, not a reason to skip.
 
@@ -14,25 +14,26 @@ _This is an environment read, not a trade call — both setups still require the
 
 | Level | Price | Distance from current |
 |---|---|---|
-| Current (ES) | 7196.00 | — |
-| Previous Day High (PDH) | 7295.25 | -99.25 |
-| Previous Day Low (PDL) | 7163.25 | 32.75 |
-| Overnight High (ONH) | 7302.00 | -106.00 |
-| Overnight Low (ONL) | 7191.25 | 4.75 |
+| Current (ES) | 7219.50 | — |
+| Previous Day High (PDH) | 7295.25 | -75.75 |
+| Previous Day Low (PDL) | 7163.25 | 56.25 |
+| Overnight High (ONH) | 7302.00 | -82.50 |
+| Overnight Low (ONL) | 7169.00 | 50.50 |
 
 ## Level Confluence
 
 Levels within 20 pts of each other (stronger, higher-conviction zones):
 
 - **PDH & ONH** are only 6.75 pts apart — a cluster worth weighting more.
+- **PDL & ONL** are only 5.75 pts apart — a cluster worth weighting more.
 
 ## Overnight Range
 
-Overnight range: **110.75 pts** vs. 20-session average of **133.88 pts** → **Normal**.
+Overnight range: **133.00 pts** vs. 20-session average of **133.88 pts** → **Normal**.
 
 ## Gap
 
-Current price is **-68.50 pts** vs. previous RTH close (7264.50).
+Current price is **-45.00 pts** vs. previous RTH close (7264.50).
 - Price is currently inside all four levels (no level broken pre-market).
 
 ## Economic Calendar Today

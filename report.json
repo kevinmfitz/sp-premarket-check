@@ -1,19 +1,19 @@
 {
   "levels": {
     "symbol": "ES=F",
-    "asOfUTC": "2026-12-10T01:55:20.836Z",
-    "currentPrice": 7196,
+    "asOfUTC": "2026-12-10T03:18:56.031Z",
+    "currentPrice": 7219.5,
     "prevDate": "2026-12-09",
     "PDH": 7295.25,
     "PDL": 7163.25,
     "prevClose": 7264.5,
     "sessionDate": "2026-12-10",
     "ONH": 7302,
-    "ONL": 7191.25,
-    "currentOnRange": 110.75,
+    "ONL": 7169,
+    "currentOnRange": 133,
     "avgOnRange20": 133.875,
     "onRangeSampleSize": 20,
-    "gapPoints": -68.5
+    "gapPoints": -45
   },
   "events": [
     {
@@ -28,6 +28,11 @@
       "a": "PDH",
       "b": "ONH",
       "distance": 6.75
+    },
+    {
+      "a": "PDL",
+      "b": "ONL",
+      "distance": 5.75
     }
   ],
   "threshold": 20,
@@ -37,7 +42,7 @@
     "verdict": "FAVORABLE",
     "verdictClass": "favorable",
     "notes": [
-      "Confluence: PDH/ONH clustered — stronger, higher-conviction zone(s) today.",
+      "Confluence: PDH/ONH, PDL/ONL clustered — stronger, higher-conviction zone(s) today.",
       "Overnight range is normal — no unusual skew toward either setup from range alone.",
       "High-impact release(s) today (CPI) — expect sharper, noisier moves; often the catalyst for the opening sweep, not a reason to skip."
     ]
