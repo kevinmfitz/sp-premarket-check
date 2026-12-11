@@ -1,50 +1,40 @@
 {
   "levels": {
     "symbol": "ES=F",
-    "asOfUTC": "2026-12-10T03:35:32.769Z",
-    "currentPrice": 7221.5,
-    "prevDate": "2026-12-09",
-    "PDH": 7295.25,
-    "PDL": 7163.25,
-    "prevClose": 7264.5,
-    "sessionDate": "2026-12-10",
-    "ONH": 7302,
-    "ONL": 7169,
-    "currentOnRange": 133,
-    "avgOnRange20": 133.875,
+    "asOfUTC": "2026-12-11T04:57:50.501Z",
+    "currentPrice": 7028.5,
+    "prevDate": "2026-12-10",
+    "PDH": 7273.75,
+    "PDL": 7044.25,
+    "prevClose": 7051,
+    "sessionDate": "2026-12-11",
+    "ONH": 7056.5,
+    "ONL": 7015.5,
+    "currentOnRange": 41,
+    "avgOnRange20": 142.325,
     "onRangeSampleSize": 20,
-    "gapPoints": -43
+    "gapPoints": -22.5
   },
-  "events": [
-    {
-      "date": "2026-12-10",
-      "event": "CPI",
-      "time": "08:30 ET",
-      "impact": "high"
-    }
-  ],
+  "events": [],
   "clusters": [
     {
-      "a": "PDH",
-      "b": "ONH",
-      "distance": 6.75
-    },
-    {
       "a": "PDL",
-      "b": "ONL",
-      "distance": 5.75
+      "b": "ONH",
+      "distance": 12.25
     }
   ],
-  "threshold": 20,
-  "rangeRead": "Normal",
-  "breakoutNotes": [],
+  "threshold": 21,
+  "rangeRead": "Tight",
+  "breakoutNotes": [
+    "Trading BELOW Previous Day Low (7044.25)"
+  ],
   "verdict": {
-    "verdict": "FAVORABLE",
-    "verdictClass": "favorable",
+    "verdict": "MIXED",
+    "verdictClass": "mixed",
     "notes": [
-      "Confluence: PDH/ONH, PDL/ONL clustered — stronger, higher-conviction zone(s) today.",
-      "Overnight range is normal — no unusual skew toward either setup from range alone.",
-      "High-impact release(s) today (CPI) — expect sharper, noisier moves; often the catalyst for the opening sweep, not a reason to skip."
+      "Confluence: PDL/ONH clustered — stronger, higher-conviction zone(s) today.",
+      "Overnight range is tight — levels are bunched close together, higher chop/false-sweep risk.",
+      "Pre-market: Trading BELOW Previous Day Low (7044.25) — that level's sweep/break may already be in motion before the open."
     ]
   }
 }
