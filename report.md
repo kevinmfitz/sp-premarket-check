@@ -1,6 +1,6 @@
 # S&P (ES/MES) Pre-Market Conditions — 2026-12-11
 
-_Generated 12/11/2026, 11:44:37 PM ET · data as of last Yahoo Finance print, informational only, not a trade signal._
+_Generated 12/12/2026, 12:57:23 AM ET · data as of last Yahoo Finance print, informational only, not a trade signal._
 
 ## Today's Read: MIXED
 
@@ -25,11 +25,11 @@ No levels within 21 pts of each other — all four levels are distinct today (no
 
 ## Overnight Range
 
-Overnight range: **96.75 pts** vs. 20-session average of **142.21 pts** → **Normal**.
+Overnight range: **96.75 pts** vs. 20-session average of **142.20 pts** → **Normal**.
 
 ## Gap
 
-Current price is **+1.25 pts** vs. previous RTH close (7067.50).
+Current price is **+1.50 pts** vs. previous RTH close (7067.25).
 - Price is currently inside all four levels (no level broken pre-market).
 
 ## Economic Calendar Today
