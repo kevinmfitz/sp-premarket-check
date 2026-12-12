@@ -1,40 +1,31 @@
 {
   "levels": {
     "symbol": "ES=F",
-    "asOfUTC": "2026-12-11T06:08:01.365Z",
-    "currentPrice": 7025.25,
-    "prevDate": "2026-12-10",
-    "PDH": 7273.75,
-    "PDL": 7044.25,
-    "prevClose": 7051,
+    "asOfUTC": "2026-12-12T04:44:37.358Z",
+    "currentPrice": 7068.75,
+    "prevDate": "2026-12-11",
+    "PDH": 7128.75,
+    "PDL": 7031.75,
+    "prevClose": 7067.5,
     "sessionDate": "2026-12-11",
-    "ONH": 7056.5,
-    "ONL": 7015.5,
-    "currentOnRange": 41,
-    "avgOnRange20": 142.3375,
+    "ONH": 7087.25,
+    "ONL": 6990.5,
+    "currentOnRange": 96.75,
+    "avgOnRange20": 142.2125,
     "onRangeSampleSize": 20,
-    "gapPoints": -25.75
+    "gapPoints": 1.25
   },
   "events": [],
-  "clusters": [
-    {
-      "a": "PDL",
-      "b": "ONH",
-      "distance": 12.25
-    }
-  ],
+  "clusters": [],
   "threshold": 21,
-  "rangeRead": "Tight",
-  "breakoutNotes": [
-    "Trading BELOW Previous Day Low (7044.25)"
-  ],
+  "rangeRead": "Normal",
+  "breakoutNotes": [],
   "verdict": {
     "verdict": "MIXED",
     "verdictClass": "mixed",
     "notes": [
-      "Confluence: PDL/ONH clustered — stronger, higher-conviction zone(s) today.",
-      "Overnight range is tight — levels are bunched close together, higher chop/false-sweep risk.",
-      "Pre-market: Trading BELOW Previous Day Low (7044.25) — that level's sweep/break may already be in motion before the open."
+      "No confluence — all four levels stand alone, each a bit weaker individually.",
+      "Overnight range is normal — no unusual skew toward either setup from range alone."
     ]
   }
 }
