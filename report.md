@@ -1,11 +1,11 @@
-# S&P (ES/MES) Pre-Market Conditions — 2026-12-11
+# S&P (ES/MES) Pre-Market Conditions — 2026-12-15
 
-_Generated 12/12/2026, 1:06:42 AM ET · data as of last Yahoo Finance print, informational only, not a trade signal._
+_Generated 12/15/2026, 4:05:56 AM ET · data as of last Yahoo Finance print, informational only, not a trade signal._
 
 ## Today's Read: MIXED
 
-- No confluence — all four levels stand alone, each a bit weaker individually.
-- Overnight range is normal — no unusual skew toward either setup from range alone.
+- Confluence: PDL/ONL clustered — stronger, higher-conviction zone(s) today.
+- Overnight range is tight — levels are bunched close together, higher chop/false-sweep risk.
 
 _This is an environment read, not a trade call — both setups still require their full live sequence to confirm._
 
@@ -13,28 +13,33 @@ _This is an environment read, not a trade call — both setups still require the
 
 | Level | Price | Distance from current |
 |---|---|---|
-| Current (ES) | 7068.75 | — |
-| Previous Day High (PDH) | 7128.75 | -60.00 |
-| Previous Day Low (PDL) | 7031.75 | 37.00 |
-| Overnight High (ONH) | 7087.25 | -18.50 |
-| Overnight Low (ONL) | 6990.50 | 78.25 |
+| Current (ES) | 7098.25 | — |
+| Previous Day High (PDH) | 7194.25 | -96.00 |
+| Previous Day Low (PDL) | 7049.00 | 49.25 |
+| Overnight High (ONH) | 7126.00 | -27.75 |
+| Overnight Low (ONL) | 7058.75 | 39.50 |
 
 ## Level Confluence
 
-No levels within 21 pts of each other — all four levels are distinct today (no confluence zone).
+Levels within 22 pts of each other (stronger, higher-conviction zones):
+
+- **PDL & ONL** are only 9.75 pts apart — a cluster worth weighting more.
 
 ## Overnight Range
 
-Overnight range: **96.75 pts** vs. 20-session average of **142.20 pts** → **Normal**.
+Overnight range: **67.25 pts** vs. 20-session average of **144.07 pts** → **Tight**.
+_Tight range = levels are bunched close together; watch for lower-quality/choppy sweeps._
 
 ## Gap
 
-Current price is **+1.50 pts** vs. previous RTH close (7067.25).
+Current price is **+48.50 pts** vs. previous RTH close (7049.75).
 - Price is currently inside all four levels (no level broken pre-market).
 
 ## Economic Calendar Today
 
-- No high-impact scheduled releases today.
+- **08:30 ET** — PPI (medium impact)
+
+_High-impact releases at/near 8:30 ET often ARE the catalyst for the initial ONH/ONL sweep right at the open — expect more noise, not necessarily a reason to skip._
 
 ---
 _Reminder: this is pre-market context only. Neither Sweep & Reclaim nor Break & Hold is confirmed until its full live sequence plays out (sweep→reclaim→structure break→retest, or break→acceptance→retest→hold→structure) during the 9:30-11:30 ET window. Trade only if the sequence actually shows up._
