@@ -1,6 +1,6 @@
 # S&P (ES/MES) Pre-Market Conditions — 2026-12-15
 
-_Generated 12/15/2026, 5:08:52 AM ET · data as of last Yahoo Finance print, informational only, not a trade signal._
+_Generated 12/15/2026, 5:17:37 AM ET · data as of last Yahoo Finance print, informational only, not a trade signal._
 
 ## Today's Read: MIXED
 
@@ -13,11 +13,11 @@ _This is an environment read, not a trade call — both setups still require the
 
 | Level | Price | Distance from current |
 |---|---|---|
-| Current (ES) | 7098.25 | — |
-| Previous Day High (PDH) | 7194.25 | -96.00 |
-| Previous Day Low (PDL) | 7049.00 | 49.25 |
-| Overnight High (ONH) | 7126.00 | -27.75 |
-| Overnight Low (ONL) | 7058.75 | 39.50 |
+| Current (ES) | 7092.75 | — |
+| Previous Day High (PDH) | 7194.25 | -101.50 |
+| Previous Day Low (PDL) | 7049.00 | 43.75 |
+| Overnight High (ONH) | 7126.00 | -33.25 |
+| Overnight Low (ONL) | 7058.75 | 34.00 |
 
 ## Level Confluence
 
@@ -32,7 +32,7 @@ _Tight range = levels are bunched close together; watch for lower-quality/choppy
 
 ## Gap
 
-Current price is **+48.50 pts** vs. previous RTH close (7049.75).
+Current price is **+43.00 pts** vs. previous RTH close (7049.75).
 - Price is currently inside all four levels (no level broken pre-market).
 
 ## Economic Calendar Today
