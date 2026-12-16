@@ -1,43 +1,37 @@
 {
   "levels": {
     "symbol": "ES=F",
-    "asOfUTC": "2026-12-15T10:17:37.058Z",
-    "currentPrice": 7092.75,
-    "prevDate": "2026-12-14",
-    "PDH": 7194.25,
-    "PDL": 7049,
-    "prevClose": 7049.75,
-    "sessionDate": "2026-12-15",
-    "ONH": 7126,
-    "ONL": 7058.75,
-    "currentOnRange": 67.25,
-    "avgOnRange20": 144.075,
+    "asOfUTC": "2026-12-16T05:22:12.041Z",
+    "currentPrice": 7005.5,
+    "prevDate": "2026-12-15",
+    "PDH": 7094.5,
+    "PDL": 6957.5,
+    "prevClose": 6958.25,
+    "sessionDate": "2026-12-16",
+    "ONH": 7006,
+    "ONL": 6934.75,
+    "currentOnRange": 71.25,
+    "avgOnRange20": 143.3,
     "onRangeSampleSize": 20,
-    "gapPoints": 43
+    "gapPoints": 47.25
   },
   "events": [
     {
-      "date": "2026-12-15",
-      "event": "PPI",
+      "date": "2026-12-16",
+      "event": "Retail Sales",
       "time": "08:30 ET",
       "impact": "medium"
     }
   ],
-  "clusters": [
-    {
-      "a": "PDL",
-      "b": "ONL",
-      "distance": 9.75
-    }
-  ],
-  "threshold": 22,
+  "clusters": [],
+  "threshold": 21,
   "rangeRead": "Tight",
   "breakoutNotes": [],
   "verdict": {
-    "verdict": "MIXED",
-    "verdictClass": "mixed",
+    "verdict": "LOW QUALITY",
+    "verdictClass": "low",
     "notes": [
-      "Confluence: PDL/ONL clustered — stronger, higher-conviction zone(s) today.",
+      "No confluence — all four levels stand alone, each a bit weaker individually.",
       "Overnight range is tight — levels are bunched close together, higher chop/false-sweep risk."
     ]
   }
