@@ -1,19 +1,19 @@
 {
   "levels": {
     "symbol": "ES=F",
-    "asOfUTC": "2026-12-16T21:13:25.934Z",
-    "currentPrice": 7028,
+    "asOfUTC": "2026-12-16T21:22:13.163Z",
+    "currentPrice": 7037,
     "prevDate": "2026-12-16",
     "PDH": 7058.5,
     "PDL": 6948.75,
     "prevClose": 7031.25,
     "sessionDate": "2026-12-16",
-    "ONH": 7032.75,
+    "ONH": 7040.25,
     "ONL": 6922.25,
-    "currentOnRange": 110.5,
-    "avgOnRange20": 143.3125,
+    "currentOnRange": 118,
+    "avgOnRange20": 143.3,
     "onRangeSampleSize": 20,
-    "gapPoints": -3.25
+    "gapPoints": 5.75
   },
   "events": [
     {
@@ -23,15 +23,21 @@
       "impact": "medium"
     }
   ],
-  "clusters": [],
+  "clusters": [
+    {
+      "a": "PDH",
+      "b": "ONH",
+      "distance": 18.25
+    }
+  ],
   "threshold": 21,
   "rangeRead": "Normal",
   "breakoutNotes": [],
   "verdict": {
-    "verdict": "MIXED",
-    "verdictClass": "mixed",
+    "verdict": "FAVORABLE",
+    "verdictClass": "favorable",
     "notes": [
-      "No confluence — all four levels stand alone, each a bit weaker individually.",
+      "Confluence: PDH/ONH clustered — stronger, higher-conviction zone(s) today.",
       "Overnight range is normal — no unusual skew toward either setup from range alone."
     ]
   }
