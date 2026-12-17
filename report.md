@@ -1,11 +1,12 @@
-# S&P (ES/MES) Pre-Market Conditions — 2026-12-16
+# S&P (ES/MES) Pre-Market Conditions — 2026-12-17
 
-_Generated 12/16/2026, 4:22:13 PM ET · data as of last Yahoo Finance print, informational only, not a trade signal._
+_Generated 12/17/2026, 12:25:39 PM ET · data as of last Yahoo Finance print, informational only, not a trade signal._
 
-## Today's Read: FAVORABLE
+## Today's Read: MIXED
 
-- Confluence: PDH/ONH clustered — stronger, higher-conviction zone(s) today.
+- No confluence — all four levels stand alone, each a bit weaker individually.
 - Overnight range is normal — no unusual skew toward either setup from range alone.
+- Pre-market: Trading ABOVE Overnight High (7129.5); Trading ABOVE Previous Day High (7058.5) — that level's sweep/break may already be in motion before the open.
 
 _This is an environment read, not a trade call — both setups still require their full live sequence to confirm._
 
@@ -13,32 +14,30 @@ _This is an environment read, not a trade call — both setups still require the
 
 | Level | Price | Distance from current |
 |---|---|---|
-| Current (ES) | 7037.00 | — |
-| Previous Day High (PDH) | 7058.50 | -21.50 |
-| Previous Day Low (PDL) | 6948.75 | 88.25 |
-| Overnight High (ONH) | 7040.25 | -3.25 |
-| Overnight Low (ONL) | 6922.25 | 114.75 |
+| Current (ES) | 7226.50 | — |
+| Previous Day High (PDH) | 7058.50 | 168.00 |
+| Previous Day Low (PDL) | 6948.75 | 277.75 |
+| Overnight High (ONH) | 7129.50 | 97.00 |
+| Overnight Low (ONL) | 7029.25 | 197.25 |
 
 ## Level Confluence
 
-Levels within 21 pts of each other (stronger, higher-conviction zones):
-
-- **PDH & ONH** are only 18.25 pts apart — a cluster worth weighting more.
+No levels within 22 pts of each other — all four levels are distinct today (no confluence zone).
 
 ## Overnight Range
 
-Overnight range: **118.00 pts** vs. 20-session average of **143.30 pts** → **Normal**.
+Overnight range: **100.25 pts** vs. 20-session average of **144.11 pts** → **Normal**.
 
 ## Gap
 
-Current price is **+5.75 pts** vs. previous RTH close (7031.25).
-- Price is currently inside all four levels (no level broken pre-market).
+Current price is **+195.25 pts** vs. previous RTH close (7031.25).
+
+- Trading ABOVE Overnight High (7129.5)
+- Trading ABOVE Previous Day High (7058.5)
 
 ## Economic Calendar Today
 
-- **08:30 ET** — Retail Sales (medium impact)
-
-_High-impact releases at/near 8:30 ET often ARE the catalyst for the initial ONH/ONL sweep right at the open — expect more noise, not necessarily a reason to skip._
+- No high-impact scheduled releases today.
 
 ---
 _Reminder: this is pre-market context only. Neither Sweep & Reclaim nor Break & Hold is confirmed until its full live sequence plays out (sweep→reclaim→structure break→retest, or break→acceptance→retest→hold→structure) during the 9:30-11:30 ET window. Trade only if the sequence actually shows up._
