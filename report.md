@@ -1,12 +1,12 @@
-# S&P (ES/MES) Pre-Market Conditions — 2026-12-17
+# S&P (ES/MES) Pre-Market Conditions — 2026-12-18
 
-_Generated 12/17/2026, 1:02:11 PM ET · data as of last Yahoo Finance print, informational only, not a trade signal._
+_Generated 12/18/2026, 12:03:26 PM ET · data as of last Yahoo Finance print, informational only, not a trade signal._
 
 ## Today's Read: MIXED
 
-- No confluence — all four levels stand alone, each a bit weaker individually.
-- Overnight range is normal — no unusual skew toward either setup from range alone.
-- Pre-market: Trading ABOVE Overnight High (7129.5); Trading ABOVE Previous Day High (7058.5) — that level's sweep/break may already be in motion before the open.
+- Confluence: PDH/ONH clustered — stronger, higher-conviction zone(s) today.
+- Overnight range is tight — levels are bunched close together, higher chop/false-sweep risk.
+- Pre-market: Trading ABOVE Overnight High (7273.75); Trading ABOVE Previous Day High (7270) — that level's sweep/break may already be in motion before the open.
 
 _This is an environment read, not a trade call — both setups still require their full live sequence to confirm._
 
@@ -14,26 +14,29 @@ _This is an environment read, not a trade call — both setups still require the
 
 | Level | Price | Distance from current |
 |---|---|---|
-| Current (ES) | 7241.00 | — |
-| Previous Day High (PDH) | 7058.50 | 182.50 |
-| Previous Day Low (PDL) | 6948.75 | 292.25 |
-| Overnight High (ONH) | 7129.50 | 111.50 |
-| Overnight Low (ONL) | 7029.25 | 211.75 |
+| Current (ES) | 7376.75 | — |
+| Previous Day High (PDH) | 7270.00 | 106.75 |
+| Previous Day Low (PDL) | 7120.00 | 256.75 |
+| Overnight High (ONH) | 7273.75 | 103.00 |
+| Overnight Low (ONL) | 7218.50 | 158.25 |
 
 ## Level Confluence
 
-No levels within 22 pts of each other — all four levels are distinct today (no confluence zone).
+Levels within 23 pts of each other (stronger, higher-conviction zones):
+
+- **PDH & ONH** are only 3.75 pts apart — a cluster worth weighting more.
 
 ## Overnight Range
 
-Overnight range: **100.25 pts** vs. 20-session average of **144.13 pts** → **Normal**.
+Overnight range: **55.25 pts** vs. 20-session average of **151.36 pts** → **Tight**.
+_Tight range = levels are bunched close together; watch for lower-quality/choppy sweeps._
 
 ## Gap
 
-Current price is **+209.75 pts** vs. previous RTH close (7031.25).
+Current price is **+109.00 pts** vs. previous RTH close (7267.75).
 
-- Trading ABOVE Overnight High (7129.5)
-- Trading ABOVE Previous Day High (7058.5)
+- Trading ABOVE Overnight High (7273.75)
+- Trading ABOVE Previous Day High (7270)
 
 ## Economic Calendar Today
 
