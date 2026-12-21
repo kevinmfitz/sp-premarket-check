@@ -1,26 +1,26 @@
 {
   "levels": {
     "symbol": "ES=F",
-    "asOfUTC": "2026-12-21T21:09:43.428Z",
-    "currentPrice": 7413.5,
+    "asOfUTC": "2026-12-21T21:16:35.752Z",
+    "currentPrice": 7418.5,
     "prevDate": "2026-12-21",
     "PDH": 7434.5,
     "PDL": 7383,
-    "prevClose": 7413.5,
+    "prevClose": 7415.25,
     "sessionDate": "2026-12-21",
-    "ONH": 7418,
+    "ONH": 7421,
     "ONL": 7354.5,
-    "currentOnRange": 63.5,
+    "currentOnRange": 66.5,
     "avgOnRange20": 138.97368421052633,
     "onRangeSampleSize": 19,
-    "gapPoints": 0
+    "gapPoints": 3.25
   },
   "events": [],
   "clusters": [
     {
       "a": "PDH",
       "b": "ONH",
-      "distance": 16.5
+      "distance": 13.5
     }
   ],
   "threshold": 21,
