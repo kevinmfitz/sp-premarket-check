@@ -1,37 +1,46 @@
 {
   "levels": {
     "symbol": "ES=F",
-    "asOfUTC": "2026-12-21T21:16:35.752Z",
-    "currentPrice": 7418.5,
+    "asOfUTC": "2026-12-22T18:28:24.952Z",
+    "currentPrice": 7364.25,
     "prevDate": "2026-12-21",
     "PDH": 7434.5,
     "PDL": 7383,
     "prevClose": 7415.25,
-    "sessionDate": "2026-12-21",
-    "ONH": 7421,
-    "ONL": 7354.5,
-    "currentOnRange": 66.5,
-    "avgOnRange20": 138.97368421052633,
-    "onRangeSampleSize": 19,
-    "gapPoints": 3.25
+    "sessionDate": "2026-12-22",
+    "ONH": 7431.25,
+    "ONL": 7366.25,
+    "currentOnRange": 65,
+    "avgOnRange20": 135.3625,
+    "onRangeSampleSize": 20,
+    "gapPoints": -51
   },
   "events": [],
   "clusters": [
     {
       "a": "PDH",
       "b": "ONH",
-      "distance": 13.5
+      "distance": 3.25
+    },
+    {
+      "a": "PDL",
+      "b": "ONL",
+      "distance": 16.75
     }
   ],
-  "threshold": 21,
+  "threshold": 20,
   "rangeRead": "Tight",
-  "breakoutNotes": [],
+  "breakoutNotes": [
+    "Trading BELOW Overnight Low (7366.25)",
+    "Trading BELOW Previous Day Low (7383)"
+  ],
   "verdict": {
     "verdict": "MIXED",
     "verdictClass": "mixed",
     "notes": [
-      "Confluence: PDH/ONH clustered — stronger, higher-conviction zone(s) today.",
-      "Overnight range is tight — levels are bunched close together, higher chop/false-sweep risk."
+      "Confluence: PDH/ONH, PDL/ONL clustered — stronger, higher-conviction zone(s) today.",
+      "Overnight range is tight — levels are bunched close together, higher chop/false-sweep risk.",
+      "Pre-market: Trading BELOW Overnight Low (7366.25); Trading BELOW Previous Day Low (7383) — that level's sweep/break may already be in motion before the open."
     ]
   }
 }
