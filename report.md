@@ -1,6 +1,6 @@
 # S&P (ES/MES) Pre-Market Conditions — 2026-12-24
 
-_Generated 12/24/2026, 1:55:46 PM ET · data as of last Yahoo Finance print, informational only, not a trade signal._
+_Generated 12/24/2026, 2:13:23 PM ET · data as of last Yahoo Finance print, informational only, not a trade signal._
 
 ## Today's Read: MIXED
 
