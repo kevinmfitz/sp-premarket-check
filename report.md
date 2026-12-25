@@ -1,12 +1,12 @@
 # S&P (ES/MES) Pre-Market Conditions — 2026-12-24
 
-_Generated 12/24/2026, 2:13:23 PM ET · data as of last Yahoo Finance print, informational only, not a trade signal._
+_Generated 12/25/2026, 1:02:43 PM ET · data as of last Yahoo Finance print, informational only, not a trade signal._
 
 ## Today's Read: MIXED
 
-- Confluence: PDH/ONL clustered — stronger, higher-conviction zone(s) today.
+- Confluence: PDL/ONH, PDL/ONL clustered — stronger, higher-conviction zone(s) today.
 - Overnight range is tight — levels are bunched close together, higher chop/false-sweep risk.
-- Pre-market: Trading ABOVE Overnight High (7464.5); Trading ABOVE Previous Day High (7446.25) — that level's sweep/break may already be in motion before the open.
+- Pre-market: Trading ABOVE Overnight High (7464.5) — that level's sweep/break may already be in motion before the open.
 
 _This is an environment read, not a trade call — both setups still require their full live sequence to confirm._
 
@@ -15,8 +15,8 @@ _This is an environment read, not a trade call — both setups still require the
 | Level | Price | Distance from current |
 |---|---|---|
 | Current (ES) | 7494.25 | — |
-| Previous Day High (PDH) | 7446.25 | 48.00 |
-| Previous Day Low (PDL) | 7366.50 | 127.75 |
+| Previous Day High (PDH) | 7499.75 | -5.50 |
+| Previous Day Low (PDL) | 7457.75 | 36.50 |
 | Overnight High (ONH) | 7464.50 | 29.75 |
 | Overnight Low (ONL) | 7440.00 | 54.25 |
 
@@ -24,7 +24,8 @@ _This is an environment read, not a trade call — both setups still require the
 
 Levels within 18 pts of each other (stronger, higher-conviction zones):
 
-- **PDH & ONL** are only 6.25 pts apart — a cluster worth weighting more.
+- **PDL & ONH** are only 6.75 pts apart — a cluster worth weighting more.
+- **PDL & ONL** are only 17.75 pts apart — a cluster worth weighting more.
 
 ## Overnight Range
 
@@ -33,10 +34,9 @@ _Tight range = levels are bunched close together; watch for lower-quality/choppy
 
 ## Gap
 
-Current price is **+52.00 pts** vs. previous RTH close (7442.25).
+Current price is **+0.00 pts** vs. previous RTH close (7494.25).
 
 - Trading ABOVE Overnight High (7464.5)
-- Trading ABOVE Previous Day High (7446.25)
 
 ## Economic Calendar Today
 
