@@ -1,6 +1,6 @@
 # S&P (ES/MES) Pre-Market Conditions — 2026-12-28
 
-_Generated 12/28/2026, 5:41:59 PM ET · data as of last Yahoo Finance print, informational only, not a trade signal._
+_Generated 12/28/2026, 5:56:55 PM ET · data as of last Yahoo Finance print, informational only, not a trade signal._
 
 ## Today's Read: MIXED
 
@@ -33,7 +33,7 @@ _Tight range = levels are bunched close together; watch for lower-quality/choppy
 
 ## Gap
 
-Current price is **+0.50 pts** vs. previous RTH close (7481.50).
+Current price is **+0.75 pts** vs. previous RTH close (7481.25).
 - Price is currently inside all four levels (no level broken pre-market).
 
 ## Economic Calendar Today
