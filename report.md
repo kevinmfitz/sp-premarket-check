@@ -1,12 +1,11 @@
 # S&P (ES/MES) Pre-Market Conditions — 2026-12-31
 
-_Generated 12/31/2026, 3:10:50 PM ET · data as of last Yahoo Finance print, informational only, not a trade signal._
+_Generated 1/1/2027, 2:12:53 PM ET · data as of last Yahoo Finance print, informational only, not a trade signal._
 
-## Today's Read: MIXED
+## Today's Read: FAVORABLE
 
-- Confluence: PDL/ONL clustered — stronger, higher-conviction zone(s) today.
-- Overnight range is tight — levels are bunched close together, higher chop/false-sweep risk.
-- Pre-market: Trading BELOW Overnight Low (7346.25); Trading BELOW Previous Day Low (7359) — that level's sweep/break may already be in motion before the open.
+- Confluence: PDH/ONH clustered — stronger, higher-conviction zone(s) today.
+- Overnight range is normal — no unusual skew toward either setup from range alone.
 
 _This is an environment read, not a trade call — both setups still require their full live sequence to confirm._
 
@@ -14,29 +13,26 @@ _This is an environment read, not a trade call — both setups still require the
 
 | Level | Price | Distance from current |
 |---|---|---|
-| Current (ES) | 7295.50 | — |
-| Previous Day High (PDH) | 7460.50 | -165.00 |
-| Previous Day Low (PDL) | 7359.00 | -63.50 |
-| Overnight High (ONH) | 7393.50 | -98.00 |
-| Overnight Low (ONL) | 7346.25 | -50.75 |
+| Current (ES) | 7306.00 | — |
+| Previous Day High (PDH) | 7377.50 | -71.50 |
+| Previous Day Low (PDL) | 7272.00 | 34.00 |
+| Overnight High (ONH) | 7393.50 | -87.50 |
+| Overnight Low (ONL) | 7302.75 | 3.25 |
 
 ## Level Confluence
 
 Levels within 17 pts of each other (stronger, higher-conviction zones):
 
-- **PDL & ONL** are only 12.75 pts apart — a cluster worth weighting more.
+- **PDH & ONH** are only 16 pts apart — a cluster worth weighting more.
 
 ## Overnight Range
 
-Overnight range: **47.25 pts** vs. 20-session average of **113.08 pts** → **Tight**.
-_Tight range = levels are bunched close together; watch for lower-quality/choppy sweeps._
+Overnight range: **90.75 pts** vs. 20-session average of **113.08 pts** → **Normal**.
 
 ## Gap
 
-Current price is **-90.25 pts** vs. previous RTH close (7385.75).
-
-- Trading BELOW Overnight Low (7346.25)
-- Trading BELOW Previous Day Low (7359)
+Current price is **-9.00 pts** vs. previous RTH close (7315.00).
+- Price is currently inside all four levels (no level broken pre-market).
 
 ## Economic Calendar Today
 
